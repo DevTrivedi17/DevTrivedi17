@@ -121,16 +121,6 @@ I combine practical experience with SIEM and endpoint security tools with **ISO/
 
 ---
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DevTrivedi17&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C7A9&icon_color=00C7A9" alt="DevTrivedi17 GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevTrivedi17&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C7A9" alt="Top Languages" />
-
-</div>
-
----
 
 ## 🤝 Connect
 
