@@ -1,12 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:00C7A9,100:3A86FF&text=Dev%20Trivedi&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Detection%20%26%20Security%20Automation&descAlignY=58&descSize=18" width="100%" alt="Dev Trivedi banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&color=0:00C7A9,100:3A86FF&text=Dev%20Trivedi&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=SOC%20Analyst%20%7C%20Threat%20Detection%20%7C%20SIEM&descSize=18&descAlignY=58" width="100%" alt="Dev Trivedi - SOC Analyst" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-trivedi-cyber/)
 [![Credly](https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/dev-trivedi.b9d8efeb)
 [![Email](https://img.shields.io/badge/Email-Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:devtrivedi17@gmail.com)
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&pause=900&color=00C7A9&center=true&vCenter=true&width=760&lines=Aspiring+SOC+Analyst;Threat+Detection+%26+SIEM;Incident+Response+%26+Log+Analysis;Security+Automation+%26+SOAR" alt="Typing introduction" />
 
 </div>
 
@@ -16,7 +14,7 @@
 
 Cybersecurity professional specializing in **SOC operations, security monitoring, detection engineering, security automation, and compliance**.
 
-I combine practical experience with SIEM and endpoint security tools with **ISO/IEC 27001 and ISO/IEC 27701** auditing knowledge—helping me investigate security events while understanding risk, governance, and organizational resilience.
+I combine practical experience with SIEM and endpoint security tools with **ISO/IEC 27001 and ISO/IEC 27701** auditing knowledge—helping me investigate security events while understanding risk, governance, and privacy requirements.
 
 <table>
   <tr>
@@ -127,8 +125,8 @@ I combine practical experience with SIEM and endpoint security tools with **ISO/
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DevTrivedi17&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C7A9&icon_color=00C7A9" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevTrivedi17&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C7A9" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=DevTrivedi17&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C7A9&icon_color=00C7A9" alt="DevTrivedi17 GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevTrivedi17&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00C7A9" alt="Top Languages" />
 
 </div>
 
