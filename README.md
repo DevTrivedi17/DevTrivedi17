@@ -1,58 +1,70 @@
+<div align="center">
+
 # Hi, I'm Dev Trivedi 👋
 
-Aspiring SOC Analyst with hands-on lab experience in SIEM monitoring,
-detection engineering, and security automation. Also an ISO 27001 &
-ISO 27701 Lead Auditor, so I understand both the alert queue and the
-compliance side of security.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dev-trivedi-cyber/)
+[![Credly](https://img.shields.io/badge/Credly-Certifications-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/dev-trivedi.b9d8efeb)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/dev-trivedi-cyber/)
-[![Credly](https://img.shields.io/badge/Credly-Certifications-orange)](https://www.credly.com/users/dev-trivedi.b9d8efeb)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=00C7A9&center=true&vCenter=true&width=700&lines=Aspiring+SOC+Analyst;Detection+Engineering+%26+SIEM;Security+Automation+%26+SOAR;ISO+27001+%2B+ISO+27701+Lead+Auditor" alt="Typing SVG" />
 
-## 🎯 What I'm Looking For
-Tier 1 SOC Analyst roles, open to GRC-adjacent positions. Based in India.
+</div>
 
-## 🛠️ Projects
-| Project | What it shows |
+## 🛡️ About Me
+
+Cybersecurity professional focused on SOC operations, security monitoring, detection engineering, security automation, and compliance.
+
+I combine hands-on experience with SIEM and security tools with ISO/IEC 27001 and ISO/IEC 27701 auditing knowledge. This helps me investigate security events while understanding risk, governance, and data protection requirements.
+
+- 🎯 Seeking **Tier 1 SOC Analyst** opportunities
+- 🤝 Open to **GRC-adjacent** cybersecurity roles
+- 📍 Based in **India**
+- 🔍 Interested in threat detection, incident response, log analysis, and security automation
+
+## 🚀 Featured Projects
+
+| Project | Focus | Key Areas |
+|---|---|---|
+| [**SOC Analyst Research 2026**](https://github.com/DevTrivedi17/Soc-analyst-research-2026) | SOC research and professional development | SOC workflows, analyst skills, incident response, threat hunting |
+| [**Security Project**](https://github.com/DevTrivedi17/Security-project) | Practical cybersecurity implementation | Security operations, hands-on labs, detection and analysis |
+
+## 🧰 Security Toolbox
+
+| Domain | Technologies & Skills |
 |---|---|
-| [SOC Automation Lab](https://github.com/DevTrivedi17/[repo-name]) | SOAR + SIEM alert enrichment and response |
-| [Detection Lab](https://github.com/DevTrivedi17/[repo-name]) | Sysmon telemetry into Splunk with custom detection rules mapped to MITRE ATT&CK |
-
-## 🧰 Tools
-- **SIEM & Endpoint:** Splunk, Sysmon, [Wazuh / Windows Event Logs]
-- **Automation:** Shuffle SOAR, 
-- **Network:** Wireshark, Nmap, pfSense
-- **Cloud:** Azure
+| **SIEM & Endpoint** | Splunk, Sysmon, Windows Event Logs |
+| **Security Automation** | Shuffle SOAR, alert enrichment, automated response |
+| **Network Security** | Wireshark, Nmap, pfSense |
+| **Operating Systems** | Windows, Linux |
+| **Cloud** | Microsoft Azure |
+| **Frameworks** | MITRE ATT&CK |
+| **GRC** | ISO 27001, ISO 27701, risk management, auditing |
 
 ## 📜 Certifications
 
-**Audit & Compliance (GRC)**
-- ISO/IEC 27001:2022 Lead Auditor, Mastermind Assurance
-- ISO/IEC 27701:2025 Lead Auditor, Mastermind Assurance
-- Governance, Risk, Compliance, and Data Privacy, IBM
+### Audit & Compliance
 
-**Security Operations & Threat Intelligence**
-- Ethical Hacker, Cisco
-- Cyber Threat Intelligence 101, arcX
-- Introduction to OSINT, Security Blue Team
+- ISO/IEC 27001:2022 Lead Auditor — Mastermind Assurance
+- ISO/IEC 27701:2025 Lead Auditor — Mastermind Assurance
+- Governance, Risk, Compliance, and Data Privacy — IBM
 
-**Cybersecurity Foundations**
-- Cybersecurity, Tech Mahindra Foundation
+### Security Operations & Threat Intelligence
+
+- Ethical Hacker — Cisco
+- Cyber Threat Intelligence 101 — arcX
+- Introduction to OSINT — Security Blue Team
+
+### Cybersecurity Foundations
+
+- Cybersecurity — Tech Mahindra Foundation
 - Cyberium Certified Cybersecurity Expert (CCCE)
 
-[View all badges on Credly](https://www.credly.com/users/dev-trivedi.b9d8efeb)
+## 🤝 Connect
 
-[View all badges on Linkdin](https://www.linkedin.com/in/dev-trivedi-cyber/)
-<!--
-**DevTrivedi17/DevTrivedi17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 💼 [LinkedIn](https://www.linkedin.com/in/dev-trivedi-cyber/)
+- 🏅 [Credly Badges](https://www.credly.com/users/dev-trivedi.b9d8efeb)
 
-Here are some ideas to get you started:
+<div align="center">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![Profile Views](https://komarev.com/ghpvc/?username=DevTrivedi17&style=for-the-badge&color=blue)
+
+</div>
